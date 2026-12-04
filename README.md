@@ -22,7 +22,7 @@ Presented research on AI agent governance at the WAIFC Annual General Meeting in
 |---|---|
 | Ad integration | **3 days → under 1 hour** per page |
 | Advertising revenue | **KRW 6.9M/month** in new revenue from NAM integration |
-| Product operations | **765 active customers / 30 days**, across 6 consistently active stores |
+| Product operations | **995 active customers / 30 days**, across 8 consistently active stores |
 | Data recovery | **54 affected customer accounts fully restored** |
 | Mobile products | **6 published mobile applications** |
 | AI product competitions | **7 awards, including 5 first-place finishes** |
